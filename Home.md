@@ -1,2 +1,4 @@
 Welcome to the LoadMoreRecyclerView wiki!
-![](https://github.com/yoonseongbok/LoadMoreRecyclerView/blob/master/images/grid_staggered.gif?raw=true)
+
+![LinearLayoutManager](https://github.com/yoonseongbok/LoadMoreRecyclerView/blob/master/images/linear.gif?raw=true)
+![GridLayoutManager and StaggeredGridLayoutManager](https://github.com/yoonseongbok/LoadMoreRecyclerView/blob/master/images/grid_staggered.gif?raw=true)
